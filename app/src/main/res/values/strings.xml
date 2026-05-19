@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Horace Vial - Contacts Address Book</string>
+    <string name="category_title">A Contacts</string>
+    <string name="contact_one_name">Alex Jones</string>
+    <string name="contact_one_address">123 Runaway Street, Virginia Beach, VA</string>
+    <string name="contact_one_phone">757-123-4567</string>
+    <string name="contact_one_email">alex.jones@yahoo.com</string>
+    <string name="contact_two_name">Billy Bob</string>
+    <string name="contact_two_address">456 Candy Lane, Virginia Beach, VA</string>
+    <string name="contact_two_phone">757-456-7891</string>
+    <string name="contact_two_email">billy.bob@yahoo.com</string>
+    <string name="view_details"></string>
+    <string name="back">Back</string>
+    <string name="contact_button">Details</string>
+
+</resources>
